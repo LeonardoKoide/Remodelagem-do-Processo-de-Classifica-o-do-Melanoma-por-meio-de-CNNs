@@ -135,9 +135,9 @@ Os datasets ISIC possuem licenças próprias — consulte os arquivos `ATTRIBUTI
 
 ```bibtex
 @thesis{seusobrenome2026,
-  title  = {Classificação de Melanoma em Imagens Dermatoscópicas com Deep Learning},
-  author = {Seu Nome Completo},
-  school = {Nome da Universidade},
+  title  = {Remodelagem do Processo de Classificação do Melanoma por meio de CNNs},
+  author = {Leonardo Fila Koide,Matheus Cezario Paconio de Souza,João Gabriel da Costa Pereira. },
+  school = {PUC-SP},
   year   = {2026},
   type   = {Trabalho de Conclusão de Curso}
 }
