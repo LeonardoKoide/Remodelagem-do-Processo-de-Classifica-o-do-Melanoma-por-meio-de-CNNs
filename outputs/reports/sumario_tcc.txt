@@ -1,0 +1,66 @@
+======================================================================
+RELATÓRIO FINAL DE MÉTRICAS — TCC ISIC 2024  (versão 2)
+Use estes números (e SOMENTE estes) em todo o texto do TCC.
+======================================================================
+
+DATASET DE TESTE
+----------------------------------------------------------------------
+  Total                : 46,533
+  Benignos             : 46,486
+  Malignos             : 47
+  Prevalência          : 0.1010%
+  Razão de desbalanc.  : 1:989
+
+MÉTRICAS GLOBAIS
+----------------------------------------------------------------------
+  AUROC                : 0.9252
+  pAUC (FPR ≤ 0.10)    : 0.4688  (normalizado)
+  AUPRC                : 0.0290
+  Ganho sobre aleat.   : 28.7×
+  ECE                  : 0.2354
+
+CENÁRIO A — Equilibrado
+----------------------------------------------------------------------
+  Limiar (τ)           : 0.481333
+  TP=   41   FP=  7312
+  FN=    6   TN= 39174
+  Recall (Sensib.)     : 87.23%
+  Specificity          : 84.27%
+  Precision (VPP)      : 0.56%
+  F1-Score             : 0.0111
+  FPR realizado        : 15.73%
+
+CENÁRIO B — Alta Segurança
+----------------------------------------------------------------------
+  Limiar (τ)           : 0.426957
+  TP=   42   FP=  8561
+  FN=    5   TN= 37925
+  Recall (Sensib.)     : 89.36%
+  Specificity          : 81.58%
+  Precision (VPP)      : 0.49%
+  F1-Score             : 0.0097
+  FPR realizado        : 18.42%
+
+======================================================================
+DISCUSSÃO TÉCNICA — pontos importantes para o texto
+======================================================================
+
+1) CALIBRAÇÃO E LIMIARES
+   ECE = 0.2354 indica calibração imperfeita: o modelo
+   tende a ser SUPERCONFIANTE nas probabilidades altas.
+   Os limiares clínicos (τ_A, τ_B) corrigem isso na prática
+   ao deslocar o ponto de operação para FPR controlado.
+
+2) PRECISION BAIXA — NÃO É BUG, É CONSEQUÊNCIA DE LONG-TAIL
+   Precision A = 0.56%, B = 0.49%.
+   Em prevalência de 0.1%, qualquer modelo com FPR > 1% terá
+   ~99% de FPs entre os alarmes. Isso é matemática, não falha.
+   A justificativa clínica deve ser EXPLÍCITA no texto:
+   triagem ≠ diagnóstico, custo de FN >> custo de FP.
+
+3) AUPRC SOBRE BASELINE
+   AUPRC = 0.0290, baseline aleatório = 0.0010.
+   O modelo é 28.7× melhor que aleatório,
+   o que é o ganho relevante a ser destacado (não o valor absoluto).
+
+======================================================================

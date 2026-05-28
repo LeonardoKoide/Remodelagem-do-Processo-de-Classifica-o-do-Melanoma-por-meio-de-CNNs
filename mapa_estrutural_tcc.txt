@@ -1,0 +1,462 @@
+Estrutura do Diretório: .
+==================================================
+
+📁 ./
+    📄 EDA_ISIC-2019 copy.ipynb
+    📄 EDA_ISIC-2019.ipynb
+    📄 ISIC_2024_Permissive_Training_GroundTruth.csv
+    📄 ISIC_2024_Permissive_Training_Supplement.csv
+    📄 TCC_Final.py
+    📄 fig7_amostras_predicao.pdf
+    📄 isic.py
+    📄 mapa_estrutural_tcc.txt
+    📄 metadata.csv
+    📄 metrics_tcc_isic.ipynb
+    📄 metrics_tcc_isic_v2.ipynb
+    📄 pastas.py
+    📄 recalcular_cv.py
+    📄 stage1_fold1.pth
+    📄 stage1_fold2.pth
+    📄 stage1_fold3.pth
+    📄 stage1_fold4.pth
+    📄 stage1_fold5.pth
+    📄 train_loss_fold1.npy
+    📄 train_loss_fold2.npy
+    📄 train_loss_fold3.npy
+    📄 train_loss_fold4.npy
+    📄 train_loss_fold5.npy
+    📄 y_pred_all_folds.npy
+    📄 y_pred_fold1.npy
+    📄 y_pred_fold2.npy
+    📄 y_pred_fold3.npy
+    📄 y_pred_fold4.npy
+    📄 y_pred_fold5.npy
+    📄 y_pred_probs.npy
+    📄 y_true.npy
+    📄 y_true_all_folds.npy
+    📄 y_true_fold1.npy
+    📄 y_true_fold2.npy
+    📄 y_true_fold3.npy
+    📄 y_true_fold4.npy
+    📄 y_true_fold5.npy
+    🖼️  [RESUMO] 2 arquivos .png
+    📁 .vscode/
+        📄 settings.json
+    📁 2016/
+        📄 EDA_ISIC_2016.ipynb
+        📄 ISBI2016_ISIC_Part1_Test_Data.zip
+        📄 ISBI2016_ISIC_Part1_Test_GroundTruth.zip
+        📄 ISBI2016_ISIC_Part1_Training_Data.zip
+        📄 ISBI2016_ISIC_Part1_Training_GroundTruth.zip
+        📁 Isic2016/
+            📁 ISBI2016_ISIC_Part1_Test_Data/
+                🖼️  [RESUMO] 379 arquivos .jpg
+            📁 ISBI2016_ISIC_Part1_Training_Data/
+                🖼️  [RESUMO] 900 arquivos .jpg
+        📁 ISIC_2016_true/
+            📄 ISBI2016_ISIC_Part3_Test_GroundTruth.csv
+            📄 ISBI2016_ISIC_Part3_Training_GroundTruth.csv
+            📁 ISBI2016_ISIC_Part1_Test_GroundTruth/
+                🖼️  [RESUMO] 379 arquivos .png
+            📁 ISBI2016_ISIC_Part1_Training_GroundTruth/
+                🖼️  [RESUMO] 900 arquivos .png
+    📁 2019/
+        📄 ISIC_2019_Training_GroundTruth.csv
+        📄 ISIC_2019_Training_Input.zip
+        📄 ISIC_2019_Training_Metadata.csv
+        📁 ISIC_2019_Training_Input/
+            📄 ATTRIBUTION.txt
+            📄 LICENSE.txt
+            🖼️  [RESUMO] 25331 arquivos .jpg
+    📁 figuras_artigo/
+        📄 fig1_roc_curve.pdf
+        📄 fig2_pauc_zoom.pdf
+        📄 fig3_distribuicao_probs.pdf
+        📄 fig4_confusion_matrices.pdf
+        📄 fig5_tta_comparison.pdf
+        📄 fig6_precision_recall.pdf
+        📄 fig7_amostras_predicao.pdf
+        📄 tabela_metricas.csv
+        🖼️  [RESUMO] 7 arquivos .png
+    📁 gradcam_outputs/
+        🖼️  [RESUMO] 6 arquivos .png
+    📁 ISIC_2024_Training_Input/
+        📄 ATTRIBUTION.txt
+        📄 LICENSE.txt
+    📁 ISIC_2024_Training_Inputt_Organized/
+        📁 00/
+            🖼️  [RESUMO] 1090 arquivos .jpg
+        📁 01/
+            🖼️  [RESUMO] 4118 arquivos .jpg
+        📁 02/
+            🖼️  [RESUMO] 3954 arquivos .jpg
+        📁 03/
+            🖼️  [RESUMO] 4135 arquivos .jpg
+        📁 04/
+            🖼️  [RESUMO] 4076 arquivos .jpg
+        📁 05/
+            🖼️  [RESUMO] 4084 arquivos .jpg
+        📁 06/
+            🖼️  [RESUMO] 4110 arquivos .jpg
+        📁 07/
+            🖼️  [RESUMO] 3989 arquivos .jpg
+        📁 08/
+            🖼️  [RESUMO] 4026 arquivos .jpg
+        📁 09/
+            🖼️  [RESUMO] 4062 arquivos .jpg
+        📁 0A/
+        📁 0B/
+        📁 0C/
+        📁 0D/
+        📁 0E/
+        📁 0F/
+        📁 10/
+            🖼️  [RESUMO] 4013 arquivos .jpg
+        📁 11/
+            🖼️  [RESUMO] 4027 arquivos .jpg
+        📁 12/
+            🖼️  [RESUMO] 4066 arquivos .jpg
+        📁 13/
+            🖼️  [RESUMO] 4014 arquivos .jpg
+        📁 14/
+            🖼️  [RESUMO] 4041 arquivos .jpg
+        📁 15/
+            🖼️  [RESUMO] 4076 arquivos .jpg
+        📁 16/
+            🖼️  [RESUMO] 3944 arquivos .jpg
+        📁 17/
+            🖼️  [RESUMO] 4100 arquivos .jpg
+        📁 18/
+            🖼️  [RESUMO] 3894 arquivos .jpg
+        📁 19/
+            🖼️  [RESUMO] 4074 arquivos .jpg
+        📁 1A/
+        📁 1B/
+        📁 1C/
+        📁 1D/
+        📁 1E/
+        📁 1F/
+        📁 20/
+            🖼️  [RESUMO] 4014 arquivos .jpg
+        📁 21/
+            🖼️  [RESUMO] 3994 arquivos .jpg
+        📁 22/
+            🖼️  [RESUMO] 4068 arquivos .jpg
+        📁 23/
+            🖼️  [RESUMO] 4010 arquivos .jpg
+        📁 24/
+            🖼️  [RESUMO] 3992 arquivos .jpg
+        📁 25/
+            🖼️  [RESUMO] 4042 arquivos .jpg
+        📁 26/
+            🖼️  [RESUMO] 4042 arquivos .jpg
+        📁 27/
+            🖼️  [RESUMO] 3987 arquivos .jpg
+        📁 28/
+            🖼️  [RESUMO] 3964 arquivos .jpg
+        📁 29/
+            🖼️  [RESUMO] 4013 arquivos .jpg
+        📁 2A/
+        📁 2B/
+        📁 2C/
+        📁 2D/
+        📁 2E/
+        📁 2F/
+        📁 30/
+            🖼️  [RESUMO] 4052 arquivos .jpg
+        📁 31/
+            🖼️  [RESUMO] 4100 arquivos .jpg
+        📁 32/
+            🖼️  [RESUMO] 4059 arquivos .jpg
+        📁 33/
+            🖼️  [RESUMO] 4018 arquivos .jpg
+        📁 34/
+            🖼️  [RESUMO] 3895 arquivos .jpg
+        📁 35/
+            🖼️  [RESUMO] 4020 arquivos .jpg
+        📁 36/
+            🖼️  [RESUMO] 3936 arquivos .jpg
+        📁 37/
+            🖼️  [RESUMO] 4027 arquivos .jpg
+        📁 38/
+            🖼️  [RESUMO] 4159 arquivos .jpg
+        📁 39/
+            🖼️  [RESUMO] 4021 arquivos .jpg
+        📁 3A/
+        📁 3B/
+        📁 3C/
+        📁 3D/
+        📁 3E/
+        📁 3F/
+        📁 40/
+            🖼️  [RESUMO] 4101 arquivos .jpg
+        📁 41/
+            🖼️  [RESUMO] 4006 arquivos .jpg
+        📁 42/
+            🖼️  [RESUMO] 4023 arquivos .jpg
+        📁 43/
+            🖼️  [RESUMO] 3976 arquivos .jpg
+        📁 44/
+            🖼️  [RESUMO] 4085 arquivos .jpg
+        📁 45/
+            🖼️  [RESUMO] 4112 arquivos .jpg
+        📁 46/
+            🖼️  [RESUMO] 3987 arquivos .jpg
+        📁 47/
+            🖼️  [RESUMO] 4055 arquivos .jpg
+        📁 48/
+            🖼️  [RESUMO] 3940 arquivos .jpg
+        📁 49/
+            🖼️  [RESUMO] 4123 arquivos .jpg
+        📁 4A/
+        📁 4B/
+        📁 4C/
+        📁 4D/
+        📁 4E/
+        📁 4F/
+        📁 50/
+            🖼️  [RESUMO] 3957 arquivos .jpg
+        📁 51/
+            🖼️  [RESUMO] 4042 arquivos .jpg
+        📁 52/
+            🖼️  [RESUMO] 4048 arquivos .jpg
+        📁 53/
+            🖼️  [RESUMO] 3967 arquivos .jpg
+        📁 54/
+            🖼️  [RESUMO] 4077 arquivos .jpg
+        📁 55/
+            🖼️  [RESUMO] 3940 arquivos .jpg
+        📁 56/
+            🖼️  [RESUMO] 3999 arquivos .jpg
+        📁 57/
+            🖼️  [RESUMO] 4014 arquivos .jpg
+        📁 58/
+            🖼️  [RESUMO] 3977 arquivos .jpg
+        📁 59/
+            🖼️  [RESUMO] 3979 arquivos .jpg
+        📁 5A/
+        📁 5B/
+        📁 5C/
+        📁 5D/
+        📁 5E/
+        📁 5F/
+        📁 60/
+            🖼️  [RESUMO] 4074 arquivos .jpg
+        📁 61/
+            🖼️  [RESUMO] 3963 arquivos .jpg
+        📁 62/
+            🖼️  [RESUMO] 4000 arquivos .jpg
+        📁 63/
+            🖼️  [RESUMO] 4085 arquivos .jpg
+        📁 64/
+            🖼️  [RESUMO] 4216 arquivos .jpg
+        📁 65/
+            🖼️  [RESUMO] 4185 arquivos .jpg
+        📁 66/
+            🖼️  [RESUMO] 4153 arquivos .jpg
+        📁 67/
+            🖼️  [RESUMO] 4125 arquivos .jpg
+        📁 68/
+            🖼️  [RESUMO] 3966 arquivos .jpg
+        📁 69/
+            🖼️  [RESUMO] 4018 arquivos .jpg
+        📁 6A/
+        📁 6B/
+        📁 6C/
+        📁 6D/
+        📁 6E/
+        📁 6F/
+        📁 70/
+            🖼️  [RESUMO] 4161 arquivos .jpg
+        📁 71/
+            🖼️  [RESUMO] 4028 arquivos .jpg
+        📁 72/
+            🖼️  [RESUMO] 4061 arquivos .jpg
+        📁 73/
+            🖼️  [RESUMO] 3897 arquivos .jpg
+        📁 74/
+            🖼️  [RESUMO] 4148 arquivos .jpg
+        📁 75/
+            🖼️  [RESUMO] 4116 arquivos .jpg
+        📁 76/
+            🖼️  [RESUMO] 4034 arquivos .jpg
+        📁 77/
+            🖼️  [RESUMO] 4069 arquivos .jpg
+        📁 78/
+            🖼️  [RESUMO] 4006 arquivos .jpg
+        📁 79/
+            🖼️  [RESUMO] 4033 arquivos .jpg
+        📁 7A/
+        📁 7B/
+        📁 7C/
+        📁 7D/
+        📁 7E/
+        📁 7F/
+        📁 80/
+            🖼️  [RESUMO] 3938 arquivos .jpg
+        📁 81/
+            🖼️  [RESUMO] 3996 arquivos .jpg
+        📁 82/
+            🖼️  [RESUMO] 4081 arquivos .jpg
+        📁 83/
+            🖼️  [RESUMO] 3935 arquivos .jpg
+        📁 84/
+            🖼️  [RESUMO] 4116 arquivos .jpg
+        📁 85/
+            🖼️  [RESUMO] 4232 arquivos .jpg
+        📁 86/
+            🖼️  [RESUMO] 4041 arquivos .jpg
+        📁 87/
+            🖼️  [RESUMO] 4035 arquivos .jpg
+        📁 88/
+            🖼️  [RESUMO] 4049 arquivos .jpg
+        📁 89/
+            🖼️  [RESUMO] 4077 arquivos .jpg
+        📁 8A/
+        📁 8B/
+        📁 8C/
+        📁 8D/
+        📁 8E/
+        📁 8F/
+        📁 90/
+            🖼️  [RESUMO] 4085 arquivos .jpg
+        📁 91/
+            🖼️  [RESUMO] 4134 arquivos .jpg
+        📁 92/
+            🖼️  [RESUMO] 4086 arquivos .jpg
+        📁 93/
+            🖼️  [RESUMO] 4043 arquivos .jpg
+        📁 94/
+            🖼️  [RESUMO] 4120 arquivos .jpg
+        📁 95/
+            🖼️  [RESUMO] 4056 arquivos .jpg
+        📁 96/
+            🖼️  [RESUMO] 3995 arquivos .jpg
+        📁 97/
+            🖼️  [RESUMO] 4067 arquivos .jpg
+        📁 98/
+            🖼️  [RESUMO] 3892 arquivos .jpg
+        📁 99/
+            🖼️  [RESUMO] 4029 arquivos .jpg
+        📁 9A/
+        📁 9B/
+        📁 9C/
+        📁 9D/
+        📁 9E/
+        📁 9F/
+        📁 A0/
+        📁 A1/
+        📁 A2/
+        📁 A3/
+        📁 A4/
+        📁 A5/
+        📁 A6/
+        📁 A7/
+        📁 A8/
+        📁 A9/
+        📁 AA/
+        📁 AB/
+        📁 AC/
+        📁 AD/
+        📁 AE/
+        📁 AF/
+        📁 B0/
+        📁 B1/
+        📁 B2/
+        📁 B3/
+        📁 B4/
+        📁 B5/
+        📁 B6/
+        📁 B7/
+        📁 B8/
+        📁 B9/
+        📁 BA/
+        📁 BB/
+        📁 BC/
+        📁 BD/
+        📁 BE/
+        📁 BF/
+        📁 C0/
+        📁 C1/
+        📁 C2/
+        📁 C3/
+        📁 C4/
+        📁 C5/
+        📁 C6/
+        📁 C7/
+        📁 C8/
+        📁 C9/
+        📁 CA/
+        📁 CB/
+        📁 CC/
+        📁 CD/
+        📁 CE/
+        📁 CF/
+        📁 D0/
+        📁 D1/
+        📁 D2/
+        📁 D3/
+        📁 D4/
+        📁 D5/
+        📁 D6/
+        📁 D7/
+        📁 D8/
+        📁 D9/
+        📁 DA/
+        📁 DB/
+        📁 DC/
+        📁 DD/
+        📁 DE/
+        📁 DF/
+        📁 E0/
+        📁 E1/
+        📁 E2/
+        📁 E3/
+        📁 E4/
+        📁 E5/
+        📁 E6/
+        📁 E7/
+        📁 E8/
+        📁 E9/
+        📁 EA/
+        📁 EB/
+        📁 EC/
+        📁 ED/
+        📁 EE/
+        📁 EF/
+        📁 F0/
+        📁 F1/
+        📁 F2/
+        📁 F3/
+        📁 F4/
+        📁 F5/
+        📁 F6/
+        📁 F7/
+        📁 F8/
+        📁 F9/
+        📁 FA/
+        📁 FB/
+        📁 FC/
+        📁 FD/
+        📁 FE/
+        📁 FF/
+    📁 metrics_outputs/
+        📄 fig7_amostras_predicao.pdf
+        📄 sumario_tcc.txt
+        🖼️  [RESUMO] 6 arquivos .png
+    📁 Resultados01/
+        📄 isic.py
+        📄 stage1_backbone.pth
+        📄 stage1_highres.pth
+        📄 tcc_graficos_artigo.ipynb
+        📄 train_loss_history.npy
+        📄 y_pred_probs.npy
+        📄 y_true.npy
+        📁 figuras_artigo/
+            📄 fig1_roc_curve.pdf
+            📄 fig2_pauc_zoom.pdf
+            📄 fig3_distribuicao_probs.pdf
+            📄 fig4_confusion_matrices.pdf
+            📄 fig5_tta_comparison.pdf
+            📄 fig6_precision_recall.pdf
+            🖼️  [RESUMO] 6 arquivos .png
